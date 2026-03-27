@@ -1,7 +1,7 @@
 from .models import Task
 
 
-def add_task(tasks: list, title:str) -> list:
+def add_task(tasks: list, title: str) -> list:
     new_id = len(tasks) + 1
     new_task = Task(new_id, title)
     return tasks + [new_task]
@@ -26,6 +26,5 @@ def sort_tasks(tasks: list, reverse: bool = False) -> list:
             else:
                 if tasks_copy[i].id > tasks_copy[j].id:
                     tasks_copy[i], tasks_copy[j] = tasks_copy[j], tasks_copy[i]
-
 
     return tasks_copy

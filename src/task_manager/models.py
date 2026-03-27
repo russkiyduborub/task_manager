@@ -4,7 +4,6 @@ class Task:
         self.title = title
         self.status = status
 
-
     def to_dict(self) -> dict:
         return {
             "id": self.id,
@@ -12,13 +11,11 @@ class Task:
             "status": self.status,
         }
 
-
     def from_dict(self, data: dict):
         self.id = data["id"]
         self.title = data["title"]
         self.status = data["status"]
         return self
-
 
     def __str__(self):
         return f"[{self.id}] {self.title} ({self.status})"

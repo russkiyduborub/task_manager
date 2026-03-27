@@ -2,7 +2,6 @@ from .services import add_task, get_tasks_by_status, sort_tasks
 from .storage import save_tasks, load_tasks
 from .utils import validate_status
 
-
 FILENAME = "data.json"
 
 
@@ -39,7 +38,7 @@ def run_cli():
 
         elif choice == "4":
             order = input("По убыванию? (y/n): ")
-            reverse = order =="y"
+            reverse = order == "y"
             tasks = sort_tasks(tasks, reverse)
             print("Отсортировано")
 
